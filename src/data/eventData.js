@@ -288,18 +288,19 @@ export const eventsData = {
       },
       description: "Join us for an exciting anime market at Stourbridge Town Hall! Experience retro gaming, anime themed trivia and challenges, the latest merchandise, win prizes, participate in cosplay competitions, and much more.",
       announcements: [
-        "Tickets on sale now!",]
-      },
+        "Tickets on sale now!",
+      ],
       socialMedia: {
-      instagram: "https://www.instagram.com/theaniarchive",
-      facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
-    },
-    ticketLink: "https://www.eventbrite.com/e/2005962410569?aff=oddtdtcreator",
-    travelInfo: {
-      fromBirmingham: "Birmingham New Street → Rugby Station (~1h 10min via CrossCountry)",
-      localTransport: "Walk (~20 min) from Rugby Town or  Bus/Drive (~5-10 min)"
+        instagram: "https://www.instagram.com/theaniarchive",
+        facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
+      },
+      ticketLink: "https://www.eventbrite.com/e/2005962410569?aff=oddtdtcreator",
+      travelInfo: {
+        fromBirmingham: "Birmingham New Street → Rugby Station (~1h 10min via CrossCountry)",
+        localTransport: "Walk (~20 min) from Rugby Town or  Bus/Drive (~5-10 min)"
+      }
     }
-  }
+}
 
 // Past events data
 export const pastEventsData = [
