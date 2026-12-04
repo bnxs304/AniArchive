@@ -19,6 +19,7 @@ import stafford31aug26 from '../images/31aug26.png'
 import telford29aug26 from '../images/29aug26.png'
 import warwickmarket21nov26 from '../images/21nov26.png'
 import stourbridge29nov26 from '../images/29nov26.png'
+import rugby12dec26 from '../images/12dec26.png'
 
 
 // City-specific variables
@@ -271,59 +272,55 @@ export const eventsData = {
     }
       */
     
-    warwick: {
-      id: '21-nov-2026',
-      city: 'warwick',
-      title: "Anime Market Warwick 2026",
-      date: "2026-11-21",
-      time: "10:00 AM - 3:00 PM",
-      image: warwickmarket21nov26,
-      status: 'upcoming',
-      highlights: ["Anime Market", "Merchandise Market"],
-      venue: {
-        name: "Myton School",
-        address: "Myton School, Nyton Rd, Warwick, CV34 6PJ",
-        coordinates: { lat: 52.28008880473914, lng: -1.5657350708512274}
-      },
-      description: "Join us for an exciting anime market in Warwick! Immerse yourself in a one a kind shopping experience with a variety of merchandise.",
-      announcements: [
-        "Tickets on sale now!",
-      ],
-      socialMedia: {
-        instagram: "https://www.instagram.com/theaniarchive",
-        facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
-      },
-      ticketLink: 'https://www.eventbrite.com/e/warwick-anime-market-tickets-2004544624934?aff=oddtdtcreator',
-    },
-
-    stourbridge: {
+    rugby: {
       id: '29-nov-2026',
-      city: 'stourbridge',
-      title: "Anime Market Stourbridge 2026",
-      date: "2026-11-29",
+      city: 'rugby',
+      title: "Anime Market Rugby 2026",
+      date: "2026-12-12",
       time: "10:00 AM - 3:00 PM",
-      image: stourbridge29nov26,
+      image: rugby12dec26,
       status: 'upcoming',
       highlights: ["Anime Market", "Merchandise Market"],
       venue: {
-        name: "Redhill School",
-        address: "Redhill School, Junction Road, Stourbridge, DY8 1JX",
-        coordinates: { lat: 52.45497372934855, lng: -2.1386291727872333}
+        name: "Bilton school",
+        address: "Bilton school, Lawford Lane, Bilton, Rugby",
+        coordinates: { lat: 52.364524, lng: -1.297964}
       },
-      description: "Join us for an exciting anime market in Stourbridge! Immerse yourself in a one a kind shopping experience with a variety of merchandise.",
+      description: "Join us for an exciting anime market at Stourbridge Town Hall! Experience retro gaming, anime themed trivia and challenges, the latest merchandise, win prizes, participate in cosplay competitions, and much more.",
       announcements: [
-        "Tickets on sale now!",
-      ],
-      socialMedia: {
-        instagram: "https://www.instagram.com/theaniarchive",
-        facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
+        "Tickets on sale now!",]
       },
-      ticketLink: 'https://www.eventbrite.com/e/stourbridge-anime-market-tickets-2004816976545?aff=oddtdtcreator',
+      socialMedia: {
+      instagram: "https://www.instagram.com/theaniarchive",
+      facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
+    },
+    ticketLink: "https://www.eventbrite.com/e/2005962410569?aff=oddtdtcreator",
+    travelInfo: {
+      fromBirmingham: "Birmingham New Street → Rugby Station (~1h 10min via CrossCountry)",
+      localTransport: "Walk (~20 min) from Rugby Town or  Bus/Drive (~5-10 min)"
     }
-}
+  }
 
 // Past events data
 export const pastEventsData = [
+  {
+    id: '29-nov-2026',
+    city: 'stourbridge',
+    title: "Anime Market Stourbridge 2026",
+    date: "2026-11-29",
+    time: "10:00 AM - 3:00 PM",
+    image: stourbridge29nov26,
+    status: 'past',
+  },
+  {
+    id: '21-nov-2026',
+    city: 'warwick',
+    title: "Anime Market Warwick 2026",
+    date: "2026-11-21",
+    time: "10:00 AM - 3:00 PM",
+    image: warwickmarket21nov26,
+    status: 'past',
+  },
   {
     id: '31-aug-2026',
     city: 'stafford',

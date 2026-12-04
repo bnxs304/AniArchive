@@ -28,6 +28,7 @@ export const getCurrentSubdomain = () => {
     if (port === '3014') return 'gloucester'
     if (port === '3015') return 'kidderminster'
     if (port === '3016') return 'stourbridge'
+    if (port === '3017') return 'rugby'
     return null
   }
   
@@ -101,7 +102,8 @@ export const getSubdomainUrl = (city) => {
                  city === 'warwick' ? '3013' :
                  city === 'gloucester' ? '3014' :
                  city === 'kidderminster' ? '3015' :
-                 city === 'stourbridge' ? '3016' : '3000'
+                 city === 'stourbridge' ? '3016' :
+                 city === 'rugby' ? '3017' : '3000'
     return `${protocol}//${hostname}:${port}`
   }
   
@@ -304,7 +306,14 @@ export const getSubdomainSEOConfig = (subdomain) => {
       ogImage: "https://www.theaniarchive.com/images/logo.png",
       twitterImage: "https://www.theaniarchive.com/images/logo.png"
     },
-
+    rugby: {
+      title: "AniArchive Rugby | Premier Anime Market",
+      description: "Join AniArchive Rugby for an epic anime market. Experience retro gaming, cosplay competitions, artist alley, TCG tournaments, and exclusive merchandise in Rugby.",
+      keywords: "aniarchive rugby, anime market rugby, gaming market rugby, Rugby anime market, Rugby gaming market, anime market Rugby, gaming market Rugby",
+      canonical: "https://rugby.theaniarchive.com/",
+      ogImage: "https://www.theaniarchive.com/images/logo.png",
+      twitterImage: "https://www.theaniarchive.com/images/logo.png"
+    }
   }
 
   return seoConfigs[subdomain] || null
