@@ -20,6 +20,8 @@ import telford29aug26 from '../images/29aug26.png'
 import warwickmarket21nov26 from '../images/21nov26.png'
 import stourbridge29nov26 from '../images/29nov26.png'
 import rugby12dec26 from '../images/12dec26.png'
+import warrington19dec26 from '../images/19dec26.png'
+import wirral20dec26 from '../images/20dec26.png'
 
 
 // City-specific variables
@@ -299,7 +301,56 @@ export const eventsData = {
         fromBirmingham: "Birmingham New Street → Rugby Station (~1h 10min via CrossCountry)",
         localTransport: "Walk (~20 min) from Rugby Town or  Bus/Drive (~5-10 min)"
       }
+    },
+    warrington: {
+      id: '19-dec-2026',
+      city: 'warrington',
+      title: "Anime Market Warrington 2026",
+      date: "2026-12-19",
+      time: "10:00 AM - 2:00 PM",
+      image: warrington19dec26,
+      status: 'upcoming',
+      highlights: ["Anime Market", "Merchandise Market"],
+      venue: {
+        name: "Padgate Academy Leisure Centre",
+        address: "Padgate Academy Leisure Centre, Insall Road, Padgate, WA2 0LN",
+        coordinates: { lat: 53.411415176602624, lng: -2.560188224752191 }
+      },
+      description: "Join us for an exciting anime market at Padgate Academy Leisure Centre! Experience retro gaming, anime themed trivia and challenges, the latest merchandise, win prizes, participate in cosplay competitions, and much more.",
+      announcements: [
+        "Tickets on sale now!",
+      ],
+      socialMedia: {
+        instagram: "https://www.instagram.com/theaniarchive",
+        facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
+      },
+      ticketLink: "https://www.eventbrite.com/e/2006025914511?aff=oddtdtcreator"
+    },
+    wirral: {
+      id: '20-dec-2026',
+      city: 'wirral',
+      title: "Anime Market Wirral 2026",
+      date: "2026-12-20",
+      time: "10:00 AM - 3:00 PM",
+      image: wirral20dec26,
+      status: 'upcoming',
+      highlights: ["Anime Market", "Merchandise Market"],
+      venue: {
+        name: "South Wirral High School",
+        address: "South Wirral High School, Plymayard Avenue, CH62 8EH",
+        coordinates: { lat: 53.31180910354769, lng: -2.9778971884129506}
+      },
+      description: "Join us for an exciting anime market at Wirral Town Hall! Experience retro gaming, anime themed trivia and challenges, the latest merchandise, win prizes, participate in cosplay competitions, and much more.",
+      announcements: [
+        "Tickets on sale now!",
+      ],
+      socialMedia: {
+        instagram: "https://www.instagram.com/theaniarchive",
+        facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
+      },
+      ticketLink: "https://www.eventbrite.com/e/2006025837280?aff=oddtdtcreator"
     }
+
 }
 
 // Past events data

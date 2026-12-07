@@ -29,6 +29,8 @@ export const getCurrentSubdomain = () => {
     if (port === '3015') return 'kidderminster'
     if (port === '3016') return 'stourbridge'
     if (port === '3017') return 'rugby'
+    if (port === '3018') return 'warrington'
+    if (port === '3019') return 'wirral'
     return null
   }
   
@@ -103,7 +105,9 @@ export const getSubdomainUrl = (city) => {
                  city === 'gloucester' ? '3014' :
                  city === 'kidderminster' ? '3015' :
                  city === 'stourbridge' ? '3016' :
-                 city === 'rugby' ? '3017' : '3000'
+                 city === 'rugby' ? '3017' :
+                 city === 'warrington' ? '3018' :
+                 city === 'wirral' ? '3019' : '3000'
     return `${protocol}//${hostname}:${port}`
   }
   
@@ -311,6 +315,22 @@ export const getSubdomainSEOConfig = (subdomain) => {
       description: "Join AniArchive Rugby for an epic anime market. Experience retro gaming, cosplay competitions, artist alley, TCG tournaments, and exclusive merchandise in Rugby.",
       keywords: "aniarchive rugby, anime market rugby, gaming market rugby, Rugby anime market, Rugby gaming market, anime market Rugby, gaming market Rugby",
       canonical: "https://rugby.theaniarchive.com/",
+      ogImage: "https://www.theaniarchive.com/images/logo.png",
+      twitterImage: "https://www.theaniarchive.com/images/logo.png"
+    },
+    warrington: {
+      title: "AniArchive Warrington | Premier Anime Market",
+      description: "Join AniArchive Warrington for an epic anime market. Experience retro gaming, cosplay competitions, artist alley, TCG tournaments, and exclusive merchandise in Warrington.",
+      keywords: "aniarchive warrington, anime market warrington, gaming market warrington, Warrington anime market, Warrington gaming market, anime market Warrington, gaming market Warrington",
+      canonical: "https://warrington.theaniarchive.com/",
+      ogImage: "https://www.theaniarchive.com/images/logo.png",
+      twitterImage: "https://www.theaniarchive.com/images/logo.png"
+    },
+    wirral: {
+      title: "AniArchive Wirral | Premier Anime Market",
+      description: "Join AniArchive Wirral for an epic anime market. Experience retro gaming, cosplay competitions, artist alley, TCG tournaments, and exclusive merchandise in Wirral.",
+      keywords: "aniarchive wirral, anime market wirral, gaming market wirral, Wirral anime market, Wirral gaming market, anime market Wirral, gaming market Wirral",
+      canonical: "https://wirral.theaniarchive.com/",
       ogImage: "https://www.theaniarchive.com/images/logo.png",
       twitterImage: "https://www.theaniarchive.com/images/logo.png"
     }
