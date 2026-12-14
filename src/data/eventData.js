@@ -22,6 +22,8 @@ import stourbridge29nov26 from '../images/29nov26.png'
 import rugby12dec26 from '../images/12dec26.png'
 import warrington19dec26 from '../images/19dec26.png'
 import wirral20dec26 from '../images/20dec26.png'
+import hereford26dec26 from '../images/26dec26.png'
+import lincoln28dec26 from '../images/28dec26.png'
 
 
 // City-specific variables
@@ -273,35 +275,6 @@ export const eventsData = {
       localTransport: "Walk (~20 min) from Stafford Town or  Bus/Drive (~5-10 min)"
     }
       */
-    
-    rugby: {
-      id: '29-nov-2026',
-      city: 'rugby',
-      title: "Anime Market Rugby 2026",
-      date: "2026-12-12",
-      time: "10:00 AM - 3:00 PM",
-      image: rugby12dec26,
-      status: 'upcoming',
-      highlights: ["Anime Market", "Merchandise Market"],
-      venue: {
-        name: "Bilton school",
-        address: "Bilton school, Lawford Lane, Bilton, Rugby",
-        coordinates: { lat: 52.364524, lng: -1.297964}
-      },
-      description: "Join us for an exciting anime market at Stourbridge Town Hall! Experience retro gaming, anime themed trivia and challenges, the latest merchandise, win prizes, participate in cosplay competitions, and much more.",
-      announcements: [
-        "Tickets on sale now!",
-      ],
-      socialMedia: {
-        instagram: "https://www.instagram.com/theaniarchive",
-        facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
-      },
-      ticketLink: "https://www.eventbrite.com/e/2005962410569?aff=oddtdtcreator",
-      travelInfo: {
-        fromBirmingham: "Birmingham New Street → Rugby Station (~1h 10min via CrossCountry)",
-        localTransport: "Walk (~20 min) from Rugby Town or  Bus/Drive (~5-10 min)"
-      }
-    },
     warrington: {
       id: '19-dec-2026',
       city: 'warrington',
@@ -349,12 +322,68 @@ export const eventsData = {
         facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
       },
       ticketLink: "https://www.eventbrite.com/e/2006025837280?aff=oddtdtcreator"
+    },
+    hereford: {
+      id: '26-dec-2026',
+      city: 'hereford',
+      title: "Anime Market Hereford 2026",
+      date: "2026-12-26",
+      time: "10:00 AM - 3:00 PM",
+      image: hereford26dec26,
+      status: 'upcoming',
+      highlights: ["Anime Market", "Merchandise Market"],
+      venue: {
+        name: "Putson Community Centre",
+        address: "Putson Community Centre, Saxon Hall, Hoarwithy Road,Putson, Hereford, HR2 6HE",
+        coordinates: { lat: 52.0379603764059, lng: -2.7127734543951436}
+      },
+      description: "Join us for an exciting anime market at Putson Community Centre! Experience retro gaming, anime themed trivia and challenges, the latest merchandise, win prizes, participate in cosplay competitions, and much more.",
+      announcements: [
+        "Tickets on sale now!",
+      ],
+      socialMedia: {
+        instagram: "https://www.instagram.com/theaniarchive",
+        facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
+      },
+      ticketLink: "https://www.eventbrite.com/e/2006026290636?aff=oddtdtcreator"
+    },
+    lincoln: {
+      id: '28-dec-2026',
+      city: 'lincoln',
+      title: "Anime Market Lincoln 2026",
+      date: "2026-12-28",
+      time: "10:00 AM - 3:00 PM",
+      image: lincoln28dec26,
+      status: 'upcoming',
+      highlights: ["Anime Market", "Merchandise Market", "Bank Holiday Special"],
+      venue: {
+        name: "Ellis suite - Windmill Farm Hotel",
+        address: "Ellis suite - Windmill Farm Hotel, Whisby Road, Lincoln, LN6 3QZ",
+        coordinates: { lat: 53.200939532731226, lng: -0.6174555865659739}
+      },
+      description: "Join us for an exciting anime market at Ellis suite - Windmill Farm Hotel! Experience retro gaming, anime themed trivia and challenges, the latest merchandise, win prizes, participate in cosplay competitions, and much more.",
+      announcements: [
+        "Tickets on sale now!",
+      ],
+      socialMedia: {
+        instagram: "https://www.instagram.com/theaniarchive",
+        facebook: "https://www.facebook.com/share/1X5nn3uunk/?mibextid=wwXIfr"
+      },
+      ticketLink: "https://www.eventbrite.com/e/2006026781103?aff=oddtdtcreator"
     }
-
 }
 
 // Past events data
 export const pastEventsData = [
+  {rugby: {
+    id: '12-dec-2026',
+    city: 'rugby',
+    title: "Anime Market Rugby 2026",
+    date: "2026-12-12",
+    time: "10:00 AM - 3:00 PM",
+    image: rugby12dec26,
+    status: 'past',
+  }},
   {
     id: '29-nov-2026',
     city: 'stourbridge',

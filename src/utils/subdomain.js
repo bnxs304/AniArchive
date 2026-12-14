@@ -31,6 +31,8 @@ export const getCurrentSubdomain = () => {
     if (port === '3017') return 'rugby'
     if (port === '3018') return 'warrington'
     if (port === '3019') return 'wirral'
+    if (port === '3020') return 'hereford'
+    if (port === '3021') return 'lincoln'
     return null
   }
   
@@ -107,7 +109,9 @@ export const getSubdomainUrl = (city) => {
                  city === 'stourbridge' ? '3016' :
                  city === 'rugby' ? '3017' :
                  city === 'warrington' ? '3018' :
-                 city === 'wirral' ? '3019' : '3000'
+                 city === 'wirral' ? '3019' :
+                 city === 'hereford' ? '3020' :
+                 city === 'lincoln' ? '3021' : '3000'
     return `${protocol}//${hostname}:${port}`
   }
   
@@ -331,6 +335,22 @@ export const getSubdomainSEOConfig = (subdomain) => {
       description: "Join AniArchive Wirral for an epic anime market. Experience retro gaming, cosplay competitions, artist alley, TCG tournaments, and exclusive merchandise in Wirral.",
       keywords: "aniarchive wirral, anime market wirral, gaming market wirral, Wirral anime market, Wirral gaming market, anime market Wirral, gaming market Wirral",
       canonical: "https://wirral.theaniarchive.com/",
+      ogImage: "https://www.theaniarchive.com/images/logo.png",
+      twitterImage: "https://www.theaniarchive.com/images/logo.png"
+    },
+    hereford: {
+      title: "AniArchive Hereford | Premier Anime Market",
+      description: "Join AniArchive Hereford for an epic anime market. Experience retro gaming, cosplay competitions, artist alley, TCG tournaments, and exclusive merchandise in Hereford.",
+      keywords: "aniarchive hereford, anime market hereford, gaming market hereford, Hereford anime market, Hereford gaming market, anime market Hereford, gaming market Hereford",
+      canonical: "https://hereford.theaniarchive.com/",
+      ogImage: "https://www.theaniarchive.com/images/logo.png",
+      twitterImage: "https://www.theaniarchive.com/images/logo.png"
+    },
+    lincoln: {
+      title: "AniArchive Lincoln | Premier Anime Market",
+      description: "Join AniArchive Lincoln for an epic anime market. Experience retro gaming, cosplay competitions, artist alley, TCG tournaments, and exclusive merchandise in Lincoln.",
+      keywords: "aniarchive lincoln, anime market lincoln, gaming market lincoln, Lincoln anime market, Lincoln gaming market, anime market Lincoln, gaming market Lincoln",
+      canonical: "https://lincoln.theaniarchive.com/",
       ogImage: "https://www.theaniarchive.com/images/logo.png",
       twitterImage: "https://www.theaniarchive.com/images/logo.png"
     }
