@@ -375,7 +375,7 @@ export const eventsData = {
 
 // Past events data
 export const pastEventsData = [
-  {rugby: {
+  {
     id: '12-dec-2026',
     city: 'rugby',
     title: "Anime Market Rugby 2026",
@@ -383,7 +383,7 @@ export const pastEventsData = [
     time: "10:00 AM - 3:00 PM",
     image: rugby12dec26,
     status: 'past',
-  }},
+  },
   {
     id: '29-nov-2026',
     city: 'stourbridge',
